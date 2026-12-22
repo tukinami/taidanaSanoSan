@@ -9,3 +9,4 @@ sakura.name,佐野伊織
 kero.name,きぬ
 homeurl,https://raw.githubusercontent.com/tukinami/taidanaSanoSan/main/
 icon,https://raw.githubusercontent.com/tukinami/taidanaSanoSan/main/.ukagaka/icon.png
+tags,all-ages,original,male,animal,comedy

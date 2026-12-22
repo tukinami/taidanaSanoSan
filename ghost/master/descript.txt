@@ -6,6 +6,7 @@ craftman,tukinami seika
 craftmanw,Œ”g ´‰Î
 craftmanurl,https://github.com/tukinami/taidanaSanoSan
 homeurl,https://raw.githubusercontent.com/tukinami/taidanaSanoSan/main/
+metainfo,https://raw.githubusercontent.com/tukinami/taidanaSanoSan/main/.ukagaka/
 
 sakura.name,²–ìˆÉD
 kero.name,‚«‚Ê
